@@ -1,5 +1,8 @@
 # Change Log
 
+### [1.2.0] - 2026-12-0319
+- Bug Fix
+
 ### [1.1.0] - 2026-01-03
 - New Publish tab added to publish the events.
 - Able to subscribe standard and monitoring events.
